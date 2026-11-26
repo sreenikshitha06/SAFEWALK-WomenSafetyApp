@@ -1,7 +1,6 @@
 
 # WomenSafety Project
-
-Project Description: WomenSafety provides emergency assistance and location-sharing features.
+Project Description: WomenSafety provides emergency assistance, location-sharing features, safety resources and trusted-contact support.
 ## Technologies
 - React Native
 - Expo
