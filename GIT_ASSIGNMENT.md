@@ -1,8 +1,7 @@
 
 # WomenSafety Project
 
-Project Description: WomenSafety is a safety application.
-
+Project Description: WomenSafety provides emergency assistance and location-sharing features.
 ## Technologies
 - React Native
 - Expo
